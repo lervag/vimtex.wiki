@@ -71,7 +71,7 @@ started as a command server with the command line option `--servername`,
 e.g. `vim --servername VIM`.  For different ways of ensuring this, see the
 [vim wiki][clientserver].
 
-## Support for multi-file projects~
+## Support for Multi-File Projects
 
 Vimtex supports most multi-file documents.  It uses a recursive search
 algorithm that should find the main LaTeX file in most cases.  For special
