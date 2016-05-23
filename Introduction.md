@@ -2,7 +2,7 @@ Vimtex provides convenient functionality for editing LaTeX documents.  The
 main goal of Vimtex is to be simple, functional, and to be easy to customize
 and evolve.
 
-# Feature overview
+# Feature Overview
 - Document compilation with [latexmk][latexmk page]
 - Support for several PDF viewers with forward search
   - [MuPDF][mupdf page]
