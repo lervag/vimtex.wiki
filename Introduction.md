@@ -78,11 +78,11 @@ algorithm that should find the main LaTeX file in most cases.  For special
 cases, there are several alternative methods for specifying the main file, see
 below.  The priority of the methods are as follows:
 
-1) Buffer variable
-2) TeX root specifier
-3) Subfiles package
-4) File `.latexmain` specifier
-5) Recursive search
+1. Buffer variable
+2. TeX root specifier
+3. Subfiles package
+4. File `.latexmain` specifier
+5. Recursive search
 
 Vimtex also supports the [import][import ctan] and [subfiles][subfiles ctan] packages that can be used to make
 it easier to work with multi-file projects. If one uses the [subfiles][subfiles ctan] package,
