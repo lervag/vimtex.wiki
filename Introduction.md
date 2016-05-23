@@ -1,5 +1,3 @@
-# Introduction
-
 Vimtex provides convenient functionality for editing LaTeX documents. The
 main goal of Vimtex is to be simple, functional, and to be easy to customize
 and evolve.
