@@ -4,7 +4,7 @@ though, that most of the mappings are also available as commands.
 [comment]: # (Add link to Vimtex commands)
 
 Many of the mappings utilize the `maplocalleader`. The right-hand sides are
-provided as `plug` mappings [comment]: # (See using plug). For any given
+provided as `plug` mappings. For any given
 `<plug>` map, the default mapping will only be created if it does not already exist.
 This means that if a user defines a custom mapping, e.g. with
 ``` viml
