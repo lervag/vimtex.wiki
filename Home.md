@@ -1,5 +1,7 @@
 Welcome to the vimtex wiki!
 
+Note: The wiki is only a supplement to [the documentation](https://raw.githubusercontent.com/lervag/vimtex/master/doc/vimtex.txt), and should _not_ be considered the main resource for information on how to configure and use vimtex. Thus, always remember to check the docs (`:h vimtex`).
+
 # Contents
 - [Introduction](https://github.com/lervag/vimtex/wiki/introduction)
   - [Feature Overview](https://github.com/lervag/vimtex/wiki/introduction#feature-overview)
