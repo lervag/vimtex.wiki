@@ -79,7 +79,16 @@ Neovim doesn't support the ``--servername'' option yet, you have to install
 
     let g:vimtex_compiler_progname = 'nvr'
 
-in your `init.vim`.
+in your `init.vim`. 
+
+`nvr` is also a drop-in replacement for `(g)vim` in backward-sync, i.e.,
+use 
+
+    nvr --remote-silent %f -c %l
+
+as editor command in your viewer configuration.
+
+
 
 ## Support for Multi-File Projects
 
