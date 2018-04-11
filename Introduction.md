@@ -71,6 +71,16 @@ started as a command server with the command line option `--servername`,
 e.g. `vim --servername VIM`.  For different ways of ensuring this, see the
 [vim wiki][clientserver].
 
+## Neovim
+
+Vimtex supports [Neovim](https://github.com/neovim/neovim). However, since 
+Neovim doesn't support the ``--servername'' option yet, you have to install
+[neovim-remote](https://github.com/mhinz/neovim-remote) and use 
+
+    let g:vimtex_compiler_progname = 'nvr'
+
+in your `init.vim`.
+
 ## Support for Multi-File Projects
 
 Vimtex supports most multi-file documents.  It uses a recursive search
