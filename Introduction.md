@@ -72,9 +72,8 @@ e.g. `vim --servername VIM`.  For different ways of ensuring this, see the
 [vim wiki][clientserver].
 
 ## Neovim
-
 Vimtex supports [Neovim](https://github.com/neovim/neovim). However, since 
-Neovim doesn't support the ``--servername'' option yet, you have to install
+Neovim doesn't support the `--servername` option yet, you have to install
 [neovim-remote](https://github.com/mhinz/neovim-remote) and use 
 
     let g:vimtex_compiler_progname = 'nvr'
