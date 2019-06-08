@@ -1,0 +1,1 @@
+Following the steps in this [blog](https://znculee.github.io/blogs/tools/vim#vimtex). You will be able to use backward search with neovim in terminal.
