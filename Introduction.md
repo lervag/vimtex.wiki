@@ -83,7 +83,7 @@ in your `init.vim`.
 `nvr` is also a drop-in replacement for `(g)vim` in backward-sync, i.e.,
 use 
 
-    nvr --remote-silent %f -c %l
+    nvr --remote-silent +%l %f
 
 as editor command in your viewer configuration.
 
