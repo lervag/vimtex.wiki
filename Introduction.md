@@ -134,6 +134,8 @@ path/sections/file2.tex
 Here `path/file.tex.latexmain` indicates for `file1.tex` and `file2.tex`
 that `path/file.tex` is the main LaTeX file.
 
+Note that your root file name must be unique. You cannot have a `path/main.tex.latexmain` for a `path/main.tex` root file, while also having additional `main.tex` files in other paths, such as `path/section1/main.tex` and `path/section2/main.tex`
+
 ### TeX root specifier
 It is also possible to specify the main TeX file with a comment in one of
 the first five lines of the current file similar to this:
