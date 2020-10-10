@@ -31,7 +31,7 @@ are valid.
 | `<localleader>lY` | `<plug>(vimtex-labels-toggle)`          | n |
 | `<localleader>lv` | `<plug>(vimtex-view)`                   | n |
 | `<localleader>lr` | `<plug>(vimtex-reverse-search)`         | n |
-| `<localleader>ll` | `<plug>(vimtex-compile-toggle)`         | n |
+| `<localleader>ll` | `<plug>(vimtex-compile)`                | n |
 | `<localleader>lk` | `<plug>(vimtex-stop)`                   | n |
 | `<localleader>lK` | `<plug>(vimtex-stop-all)`               | n |
 | `<localleader>le` | `<plug>(vimtex-errors)`                 | n |
