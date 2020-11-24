@@ -1,10 +1,12 @@
-Vimtex provides a comprehensive set of syntax groups that can be used for fine-tuning syntax highlighting of TeX and BibTeX files to your own tates. The following snippet (to be put in your `init.vim` or color scheme file; it's written for neovim with `termguicolors` set but should be easy to adapt for vim) can serve as a basis for your own customization.
+From version 2.0, Vimtex provides a comprehensive set of syntax groups that can be used for fine-tuning syntax highlighting of TeX and BibTeX files to your own tastes. The reference for the core syntax groups can be found in `:help vimtex-syntax-reference`.
+
+The following snippet can serve as a basis for your own customization. You can put it in your `init.vim` or in a colorscheme file. It's written for neovim with `termguicolors` set, but should be easy to adapt for Vim.
 
 ```vim
 set background=dark
 
-function! s:hi(group, guifg, guibg, attr)
-  let l:cmd = 'hi ' . a:group
+function! s:highlight(group, guifg, guibg, attr)
+  let l:cmd = 'highlight ' . a:group
   if a:guifg != ''
     let l:cmd .= ' guifg=' . a:guifg
   endif
@@ -35,56 +37,56 @@ let s:aurora4 = '#A3BE8C'
 let s:aurora5 = '#A093C7'
 
 " basic groups
-call s:hi('texCmd', s:frost3,  '', '')
-call s:hi('texArg', s:aurora3, '', '')
-call s:hi('texOpt', s:frost2,  '', '')
+call s:highlight('texCmd', s:frost3,  '', '')
+call s:highlight('texArg', s:aurora3, '', '')
+call s:highlight('texOpt', s:frost2,  '', '')
 
 " symbols
-call s:hi('texSymbol',      s:aurora5, '', '')
-call s:hi('texSpecialChar', s:frost3,  '', '')
+call s:highlight('texSymbol',      s:aurora5, '', '')
+call s:highlight('texSpecialChar', s:frost3,  '', '')
 hi! link texDelim       texSymbol
 hi! link texTabularChar texSymbol
 
 " sectioning etc.
-call s:hi('texCmdParts',     s:aurora2, '', '')
-call s:hi('texPartArgTitle', s:aurora3, '', '')
-call s:hi('texCmdTitle',     s:aurora2, '', '')
-call s:hi('texCmdAuthor',    s:aurora2, '', '')
-call s:hi('texTitleArg',     s:aurora3, '', 'bold')
-call s:hi('texAuthorArg',    s:aurora3, '', 'italic')
-call s:hi('texFootnoteArg',  s:snow1,   '', 'italic')
+call s:highlight('texCmdParts',     s:aurora2, '', '')
+call s:highlight('texPartArgTitle', s:aurora3, '', '')
+call s:highlight('texCmdTitle',     s:aurora2, '', '')
+call s:highlight('texCmdAuthor',    s:aurora2, '', '')
+call s:highlight('texTitleArg',     s:aurora3, '', 'bold')
+call s:highlight('texAuthorArg',    s:aurora3, '', 'italic')
+call s:highlight('texFootnoteArg',  s:snow1,   '', 'italic')
 
 " environments
-call s:hi('texCmdEnv',     s:frost3,  '', '')
-call s:hi('texEnvArgName', s:aurora2, '', '')
-call s:hi('texEnvOpt',     s:aurora3, '', '')
+call s:highlight('texCmdEnv',     s:frost3,  '', '')
+call s:highlight('texEnvArgName', s:aurora2, '', '')
+call s:highlight('texEnvOpt',     s:aurora3, '', '')
 
 " mathmode
-call s:hi('texMathRegion',      s:frost1, '', '')
-call s:hi('texMathCmd',         s:frost2, '', '')
-call s:hi('texMathDelim',       s:frost2, '', '')
-call s:hi('texMathDelimRegion', s:frost3, '', '')
-call s:hi('texMathCmdEnv',      s:frost3, '', '')
-call s:hi('texMathEnvArgName',  s:frost3, '', '')
+call s:highlight('texMathRegion',      s:frost1, '', '')
+call s:highlight('texMathCmd',         s:frost2, '', '')
+call s:highlight('texMathDelim',       s:frost2, '', '')
+call s:highlight('texMathDelimRegion', s:frost3, '', '')
+call s:highlight('texMathCmdEnv',      s:frost3, '', '')
+call s:highlight('texMathEnvArgName',  s:frost3, '', '')
 hi! link texCmdMathText texCmdMathEnv
 hi! link texCmdMathEnv  texMathCmdEnv
 
 " labels and references
-call s:hi('texCmdRef', s:frost3,  '', '')
-call s:hi('texRefArg', s:aurora4, '', '')
-call s:hi('texRefOpt', s:aurora5, '', '')
-call s:hi('texUrlArg', s:frost4,  '', 'underline')
+call s:highlight('texCmdRef', s:frost3,  '', '')
+call s:highlight('texRefArg', s:aurora4, '', '')
+call s:highlight('texRefOpt', s:aurora5, '', '')
+call s:highlight('texUrlArg', s:frost4,  '', 'underline')
 hi! link texCmdCRef     texCmdRef
 hi! link texHrefArgLink texUrlArg
 hi! link texHrefArgText texOpt
 
 " files
-call s:hi('texFileArg', s:aurora5, '', '')
-call s:hi('texFileOpt', s:frost2,  '', '')
+call s:highlight('texFileArg', s:aurora5, '', '')
+call s:highlight('texFileOpt', s:frost2,  '', '')
 
 " bibtex
-call s:hi('bibType',     s:aurora2, '', '')
-call s:hi('bibKey',      s:aurora4, '', '')
-call s:hi('bibEntryKw',  s:frost1,  '', '')
-call s:hi('bibVariable', s:aurora3, '', '')
+call s:highlight('bibType',     s:aurora2, '', '')
+call s:highlight('bibKey',      s:aurora4, '', '')
+call s:highlight('bibEntryKw',  s:frost1,  '', '')
+call s:highlight('bibVariable', s:aurora3, '', '')
 ```
