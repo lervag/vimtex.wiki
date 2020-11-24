@@ -1,6 +1,4 @@
-Welcome to the vimtex wiki!
-
-Note: The wiki is only a supplement to [the documentation](https://raw.githubusercontent.com/lervag/vimtex/master/doc/vimtex.txt), and should _not_ be considered the main resource for information on how to configure and use vimtex. Thus, always remember to check the docs (`:h vimtex`).
+Welcome to the Vimtex wiki! Note that this wiki is only a _supplement_ to [the documentation](https://raw.githubusercontent.com/lervag/vimtex/master/doc/vimtex.txt). It should _not_ be considered the main resource for information on how to configure and use Vimtex. Thus, always remember to check the docs (`:h vimtex`).
 
 # Contents
 - [Introduction](https://github.com/lervag/vimtex/wiki/introduction)
@@ -10,3 +8,5 @@ Note: The wiki is only a supplement to [the documentation](https://raw.githubuse
   - [Comment on Internal TeX Plugin](https://github.com/lervag/vimtex/wiki/introduction#comment-on-internal-tex-plugin)
 - [Usage](https://github.com/lervag/vimtex/wiki/usage)
   - [Default Mappings](https://github.com/lervag/vimtex/wiki/usage#default-mappings)
+- [Highlight groups](https://github.com/lervag/vimtex/wiki/Highlight-groups)
+- [Backward Search in command line on MacOS](https://github.com/lervag/vimtex/wiki/Backward-Search-in-command-line-on-MacOS)
