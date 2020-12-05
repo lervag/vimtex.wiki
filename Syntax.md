@@ -1,4 +1,30 @@
-From version 2.0, Vimtex provides a comprehensive set of syntax groups that can be used for fine-tuning syntax highlighting of TeX and BibTeX files to your own tastes. The reference for the core syntax groups can be found in `:help vimtex-syntax-reference`.
+From version 2.0, Vimtex provides a full syntax plugin for LaTeX files. The
+changes allow much finer as well as more consistent control over the syntax
+highlighting. However, it should be stressed that Vimtex v2.0 syntax groups are
+not named the same as the built-in syntax highlighting. This brings breaking
+changes e.g. for configuration or plugins that rely on the syntax groups names.
+
+This wiki page aims to both give some hints on how to customize the syntax
+highlighting and to show some ways to alleivate the breaking changes.
+
+## Patching incompatible syntax group names
+
+The following is a listing that one may use to avoid these incompatibilities:
+
+```vim
+hi link texMathZoneG texMathRegionEnv
+hi link texMathZoneGS texMathRegionEnvStarred
+hi link texMathZoneW texMathRegion
+hi link texMathZoneX texMathRegionX
+hi link texMathZoneY texMathRegionXX
+hi link texMathZoneZ texMathRegionEnsured
+
+hi link texStatement texCmd
+```
+
+## Customized syntax highlight
+
+Vimtex now provides a comprehensive set of syntax groups that can be used for fine-tuning syntax highlighting of TeX files to your own tastes. The reference for the core syntax groups can be found in `:help vimtex-syntax-reference`.
 
 The following snippet can serve as a basis for your own customization. You can put it in your `init.vim` or in a colorscheme file. It's written for neovim with `termguicolors` set, but should be easy to adapt for Vim.
 
