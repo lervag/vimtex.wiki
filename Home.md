@@ -8,5 +8,7 @@ Welcome to the Vimtex wiki! Note that this wiki is only a _supplement_ to [the d
   - [Comment on Internal TeX Plugin](https://github.com/lervag/vimtex/wiki/introduction#comment-on-internal-tex-plugin)
 - [Usage](https://github.com/lervag/vimtex/wiki/usage)
   - [Default Mappings](https://github.com/lervag/vimtex/wiki/usage#default-mappings)
-- [Highlight groups](https://github.com/lervag/vimtex/wiki/Highlight-groups)
+- [Syntax](https://github.com/lervag/vimtex/wiki/Syntax)
+  - [Patching incompatible syntax group names](https://github.com/lervag/vimtex/wiki/Syntax#patching-incompatible-syntax-group-names)
+  - [Customized syntax highlighting](https://github.com/lervag/vimtex/wiki/Syntax#customized-syntax-highlight)
 - [Backward Search in command line on MacOS](https://github.com/lervag/vimtex/wiki/Backward-Search-in-command-line-on-MacOS)
