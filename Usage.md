@@ -27,8 +27,6 @@ are valid.
 | `<localleader>lI` | `<plug>(vimtex-info-full)`              | n |
 | `<localleader>lt` | `<plug>(vimtex-toc-open)`               | n |
 | `<localleader>lT` | `<plug>(vimtex-toc-toggle)`             | n |
-| `<localleader>ly` | `<plug>(vimtex-labels-open)`            | n |
-| `<localleader>lY` | `<plug>(vimtex-labels-toggle)`          | n |
 | `<localleader>lv` | `<plug>(vimtex-view)`                   | n |
 | `<localleader>lr` | `<plug>(vimtex-reverse-search)`         | n |
 | `<localleader>ll` | `<plug>(vimtex-compile)`                | n |
