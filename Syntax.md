@@ -12,14 +12,15 @@ highlighting and to show some ways to alleivate the breaking changes.
 The following is a listing that one may use to avoid these incompatibilities:
 
 ```vim
-hi link texMathZoneG texMathZoneEnv
-hi link texMathZoneGS texMathZoneEnvStarred
-hi link texMathZoneW texMathZone
-hi link texMathZoneX texMathZoneX
-hi link texMathZoneY texMathZoneXX
-hi link texMathZoneZ texMathZoneEnsured
+highlight link texMathZoneV texMathZoneLI
+highlight link texMathZoneW texMathZoneLD
+highlight link texMathZoneX texMathZoneTI
+highlight link texMathZoneY texMathZoneTD
+highlight link texMathZoneG texMathZoneEnv
+highlight link texMathZoneGS texMathZoneEnvStarred
+highlight link texMathZoneZ texMathZoneEnsured
 
-hi link texStatement texCmd
+highlight link texStatement texCmd
 ```
 
 ## Customized syntax highlight
