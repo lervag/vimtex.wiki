@@ -1,1 +1,13 @@
-Following the steps in this [blog](https://znculee.github.io/blogs/tools/vim#vimtex). You will be able to use backward search with neovim in terminal.
+Configure Skim as follows:
+
+**Settings (CMD+') --> Sync**:
+```
+PDF-Tex Sync Support:
+
+Preset: Custom
+Command: nvim
+Arguments: --headless -c "VimtexInverseSearch %line '%file'"
+```
+![image](https://github.com/lervag/vimtex/assets/29279079/79cb8031-1b16-48e3-bb8d-e316a66d00ca)
+
+Use CMD+SHIFT+J to perform a backward search on a Skim instance initiated from neovim.
