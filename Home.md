@@ -12,3 +12,4 @@ Welcome to the Vimtex wiki! Note that this wiki is only a _supplement_ to [the d
   - [Patching incompatible syntax group names](https://github.com/lervag/vimtex/wiki/Syntax#patching-incompatible-syntax-group-names)
   - [Customized syntax highlighting](https://github.com/lervag/vimtex/wiki/Syntax#customized-syntax-highlight)
 - [Backward Search in command line on MacOS](https://github.com/lervag/vimtex/wiki/Backward-Search-in-command-line-on-MacOS)
+- [which-key.nvim support](https://github.com/lervag/vimtex/wiki/which%E2%80%90key.nvim-support)
