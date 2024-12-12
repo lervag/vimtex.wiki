@@ -528,7 +528,7 @@ return {
       callback = function(event)
         local wk = require("which-key")
         wk.add({
-          buffer = ev.buf,
+          buffer = event.buf,
           -- see snippet at the top
         })
       end,
