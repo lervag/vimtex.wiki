@@ -284,7 +284,7 @@ wk.add({
     },
     {
       "]]",
-      "<plug>(vimtex-close-delimeter)",
+      "<plug>(vimtex-delim-close)",
       desc = "Close delimeter",
       icon = { icon = "󰅩", color = "green" },
       mode = "i",
