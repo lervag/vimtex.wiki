@@ -1,6 +1,9 @@
+**Important remark** by @lervag: I do not have time to maintain and keep the wiki pages up to date. I do take responsibility for the README file and the main documentation. Readers are therefore strongly recommended to read `:help vimtex` and to use the docs as the first source of information for anything VimTeX. The wiki pages should be considered as supplementary information only.
+
 Vimtex provides convenient functionality for editing LaTeX documents.  The
 main goal of Vimtex is to be simple, functional, and to be easy to customize
 and evolve.
+
 
 # Feature Overview
 - Document compilation with [latexmk][latexmk page]
